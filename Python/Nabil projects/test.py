@@ -1,0 +1,1 @@
+print("DICE GAME".lower())
